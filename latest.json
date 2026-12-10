@@ -1,9 +1,9 @@
 {
   "version": "0.30.1",
   "zip": "chat-wreck-0.30.1.zip",
-  "sha256": "db4709447bda32afec31cc10248b7e9b9adf4081aec5d679c34f53fed78dd99c",
-  "size": 4679744,
+  "sha256": "0001b63c94e9f205aeccb2be4d739493775634860f2e2a47894d5e69d56559c6",
+  "size": 4679917,
   "files": 2731,
-  "notes": "Test update: proves the Update button works. No changes to games, gifts or sounds.",
-  "date": "2026-12-10T10:32:48Z"
+  "notes": "Faster update checks. No changes to games, gifts or sounds.",
+  "date": "2026-12-10T10:33:13Z"
 }
