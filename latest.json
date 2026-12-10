@@ -1,9 +1,9 @@
 {
-  "version": "0.30.1",
-  "zip": "chat-wreck-0.30.1.zip",
-  "sha256": "0001b63c94e9f205aeccb2be4d739493775634860f2e2a47894d5e69d56559c6",
-  "size": 4679917,
+  "version": "0.30.2",
+  "zip": "chat-wreck-0.30.2.zip",
+  "sha256": "45b67da5a854c2b5efb6b2aad6e36f624ab06f7129514e09d59f0634b61b34ac",
+  "size": 4679895,
   "files": 2731,
-  "notes": "Faster update checks. No changes to games, gifts or sounds.",
-  "date": "2026-12-10T10:33:13Z"
+  "notes": "Fixes the Settings update screen getting stuck on Checking.",
+  "date": "2026-12-10T10:47:06Z"
 }
