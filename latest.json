@@ -1,0 +1,9 @@
+{
+  "version": "0.30.0",
+  "zip": "chat-wreck-0.30.0.zip",
+  "sha256": "d8a006d1c87e0d01a833f67e5fb8aeb851f00ef53951e433cf99016187c33bfa",
+  "size": 4679742,
+  "files": 2731,
+  "notes": "Adds Check for updates in Settings.",
+  "date": "2026-12-10T10:30:33Z"
+}
