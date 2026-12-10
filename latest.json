@@ -1,9 +1,9 @@
 {
-  "version": "0.30.2",
-  "zip": "chat-wreck-0.30.2.zip",
-  "sha256": "45b67da5a854c2b5efb6b2aad6e36f624ab06f7129514e09d59f0634b61b34ac",
-  "size": 4679895,
-  "files": 2731,
-  "notes": "Fixes the Settings update screen getting stuck on Checking.",
-  "date": "2026-12-10T10:47:06Z"
+  "version": "0.30.3",
+  "zip": "chat-wreck-0.30.3.zip",
+  "sha256": "161fb3e18a22642b5bae3055b48e2e2061ad0bb1eeb7e5a66e8ada3728f77d88",
+  "size": 4738643,
+  "files": 2734,
+  "notes": "Updates never delete game plug-ins you added yourself.",
+  "date": "2026-12-10T11:22:06Z"
 }
