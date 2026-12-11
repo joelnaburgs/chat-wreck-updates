@@ -1,9 +1,9 @@
 {
-  "version": "0.31.0",
-  "zip": "chat-wreck-0.31.0.zip",
-  "sha256": "c49f74147867339c7c0a253cea9a729a15f6b841970971d60ed77f8a15c940e2",
-  "size": 5628702,
+  "version": "0.31.1",
+  "zip": "chat-wreck-0.31.1.zip",
+  "sha256": "a0637a23ada98ccf40cf00ae25ac9afef1bb4eaa462f95d4edaefdab83b5a730",
+  "size": 5628859,
   "files": 2736,
-  "notes": "Sounds: click a gift's sound to pick from your sound library. Uploading a new file is the last option in the list. Includes the FEST event changes for Getting Over It.",
-  "date": "2026-12-11T23:34:21Z"
+  "notes": "Sound packs now swap a gift's existing sound instead of adding a second row.",
+  "date": "2026-12-11T23:37:47Z"
 }
