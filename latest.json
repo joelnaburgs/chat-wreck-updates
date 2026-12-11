@@ -1,9 +1,9 @@
 {
-  "version": "0.30.3",
-  "zip": "chat-wreck-0.30.3.zip",
-  "sha256": "161fb3e18a22642b5bae3055b48e2e2061ad0bb1eeb7e5a66e8ada3728f77d88",
-  "size": 4738643,
-  "files": 2734,
-  "notes": "Updates never delete game plug-ins you added yourself.",
-  "date": "2026-12-10T11:22:06Z"
+  "version": "0.31.0",
+  "zip": "chat-wreck-0.31.0.zip",
+  "sha256": "c49f74147867339c7c0a253cea9a729a15f6b841970971d60ed77f8a15c940e2",
+  "size": 5628702,
+  "files": 2736,
+  "notes": "Sounds: click a gift's sound to pick from your sound library. Uploading a new file is the last option in the list. Includes the FEST event changes for Getting Over It.",
+  "date": "2026-12-11T23:34:21Z"
 }
