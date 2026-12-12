@@ -1,9 +1,9 @@
 {
-  "version": "0.32.2",
-  "zip": "chat-wreck-0.32.2.zip",
-  "sha256": "ff617cc28bbe75f6c755ddcfa94d34cfb33cf0d82c5241711ce732db06685e53",
-  "size": 5635204,
+  "version": "0.32.3",
+  "zip": "chat-wreck-0.32.3.zip",
+  "sha256": "1608d2965c49a4caa5fbe2d58da53cc8ab06aafa5872c06aa6e2fc861c225dfb",
+  "size": 5635221,
   "files": 2737,
-  "notes": "Top likers link now uses a name LIVE Studio accepts (no bare IP, no port).",
-  "date": "2026-12-12T05:20:54Z"
+  "notes": "Top likers: link LIVE Studio accepts, likes sit right next to the name.",
+  "date": "2026-12-12T05:24:55Z"
 }
