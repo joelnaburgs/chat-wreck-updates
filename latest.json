@@ -1,9 +1,9 @@
 {
-  "version": "0.31.1",
-  "zip": "chat-wreck-0.31.1.zip",
-  "sha256": "a0637a23ada98ccf40cf00ae25ac9afef1bb4eaa462f95d4edaefdab83b5a730",
-  "size": 5628859,
-  "files": 2736,
-  "notes": "Sound packs now swap a gift's existing sound instead of adding a second row.",
-  "date": "2026-12-11T23:37:47Z"
+  "version": "0.32.0",
+  "zip": "chat-wreck-0.32.0.zip",
+  "sha256": "02df4378df49a85faacfaf0508f0763d1c52b01ed737bba516f35a0631f94695",
+  "size": 5634857,
+  "files": 2737,
+  "notes": "Top likers overlay: top 10 viewers by likes this LIVE, with a Copy link in the Overlay tab that works on the streaming PC.",
+  "date": "2026-12-12T04:26:24Z"
 }
