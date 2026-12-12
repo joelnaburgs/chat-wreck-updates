@@ -1,9 +1,9 @@
 {
-  "version": "0.32.1",
-  "zip": "chat-wreck-0.32.1.zip",
-  "sha256": "5101204d42b4233d6da3510cb07c0ec57728302b6825c1792a476f20cdce6b70",
-  "size": 5634822,
+  "version": "0.32.2",
+  "zip": "chat-wreck-0.32.2.zip",
+  "sha256": "ff617cc28bbe75f6c755ddcfa94d34cfb33cf0d82c5241711ce732db06685e53",
+  "size": 5635204,
   "files": 2737,
-  "notes": "Top likers: no title, red hearts, white numbers. Old stream counter removed from the Overlay tab.",
-  "date": "2026-12-12T04:53:59Z"
+  "notes": "Top likers link now uses a name LIVE Studio accepts (no bare IP, no port).",
+  "date": "2026-12-12T05:20:54Z"
 }
