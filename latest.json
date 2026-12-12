@@ -1,9 +1,9 @@
 {
-  "version": "0.32.3",
-  "zip": "chat-wreck-0.32.3.zip",
-  "sha256": "1608d2965c49a4caa5fbe2d58da53cc8ab06aafa5872c06aa6e2fc861c225dfb",
-  "size": 5635221,
+  "version": "0.32.4",
+  "zip": "chat-wreck-0.32.4.zip",
+  "sha256": "aad6da374b9911f533c264c03fe2dda8fda0eab536140a8854706992ca9ca3b0",
+  "size": 5635786,
   "files": 2737,
-  "notes": "Top likers: link LIVE Studio accepts, likes sit right next to the name.",
-  "date": "2026-12-12T05:24:55Z"
+  "notes": "Stream Deck button can reset the Top likers board (Overlay tab has the link).",
+  "date": "2026-12-12T06:07:35Z"
 }
