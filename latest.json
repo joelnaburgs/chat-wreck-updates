@@ -1,9 +1,9 @@
 {
-  "version": "0.32.0",
-  "zip": "chat-wreck-0.32.0.zip",
-  "sha256": "02df4378df49a85faacfaf0508f0763d1c52b01ed737bba516f35a0631f94695",
-  "size": 5634857,
+  "version": "0.32.1",
+  "zip": "chat-wreck-0.32.1.zip",
+  "sha256": "5101204d42b4233d6da3510cb07c0ec57728302b6825c1792a476f20cdce6b70",
+  "size": 5634822,
   "files": 2737,
-  "notes": "Top likers overlay: top 10 viewers by likes this LIVE, with a Copy link in the Overlay tab that works on the streaming PC.",
-  "date": "2026-12-12T04:26:24Z"
+  "notes": "Top likers: no title, red hearts, white numbers. Old stream counter removed from the Overlay tab.",
+  "date": "2026-12-12T04:53:59Z"
 }
