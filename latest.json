@@ -1,9 +1,9 @@
 {
-  "version": "0.32.4",
-  "zip": "chat-wreck-0.32.4.zip",
-  "sha256": "aad6da374b9911f533c264c03fe2dda8fda0eab536140a8854706992ca9ca3b0",
-  "size": 5635786,
+  "version": "0.33.0",
+  "zip": "chat-wreck-0.33.0.zip",
+  "sha256": "93fc256b2fee086e1e908ce40b38682e24027d763e07c17021196230941847bc",
+  "size": 5636624,
   "files": 2737,
-  "notes": "Stream Deck button can reset the Top likers board (Overlay tab has the link).",
-  "date": "2026-12-12T06:07:35Z"
+  "notes": "Getting Over It: new 'Remove all hats' gift action, big hat combos capped at 50-60 so the game stays smooth, and gift sounds now saved per game (switching games swaps the sounds too).",
+  "date": "2026-12-12T22:07:26Z"
 }
