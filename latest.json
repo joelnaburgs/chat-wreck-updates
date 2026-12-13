@@ -1,9 +1,9 @@
 {
-  "version": "0.33.1",
-  "zip": "chat-wreck-0.33.1.zip",
-  "sha256": "d4743336381aa17fde509d1f6b675686caa6856ab913cf3e5cdb149ac302f6ab",
-  "size": 5636862,
+  "version": "0.33.2",
+  "zip": "chat-wreck-0.33.2.zip",
+  "sha256": "95df458e251d0cdf81389686861125fdb5f662de751e65982449d078e96ea2ed",
+  "size": 5636926,
   "files": 2737,
-  "notes": "Top likers board drawn sharper: fills any source size (use 1020 x 1500), thinner outlines, bigger names.",
-  "date": "2026-12-13T03:50:52Z"
+  "notes": "Sounds tab now says which game the sounds are for. Each game keeps its own gift sounds.",
+  "date": "2026-12-13T04:22:57Z"
 }
