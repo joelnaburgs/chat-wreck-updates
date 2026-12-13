@@ -1,9 +1,9 @@
 {
-  "version": "0.33.0",
-  "zip": "chat-wreck-0.33.0.zip",
-  "sha256": "93fc256b2fee086e1e908ce40b38682e24027d763e07c17021196230941847bc",
-  "size": 5636624,
+  "version": "0.33.1",
+  "zip": "chat-wreck-0.33.1.zip",
+  "sha256": "d4743336381aa17fde509d1f6b675686caa6856ab913cf3e5cdb149ac302f6ab",
+  "size": 5636862,
   "files": 2737,
-  "notes": "Getting Over It: new 'Remove all hats' gift action, big hat combos capped at 50-60 so the game stays smooth, and gift sounds now saved per game (switching games swaps the sounds too).",
-  "date": "2026-12-12T22:07:26Z"
+  "notes": "Top likers board drawn sharper: fills any source size (use 1020 x 1500), thinner outlines, bigger names.",
+  "date": "2026-12-13T03:50:52Z"
 }
