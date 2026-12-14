@@ -1,9 +1,9 @@
 {
   "version": "0.33.5",
   "zip": "chat-wreck-0.33.5.zip",
-  "sha256": "ff9ee6d0c2455a2ed10edb10d673dd7cd202966587066053dab26cde01b08eca",
-  "size": 5638663,
+  "sha256": "159f032435323fc4866b52b31af060712806f6cff68e95d943c3a59e83b68113",
+  "size": 5638703,
   "files": 2737,
-  "notes": "Minecraft: Nuke now works on boats and in water (floating TNT cage).",
-  "date": "2026-12-14T07:17:23Z"
+  "notes": "Minecraft: Nuke now works on boats and in water (the sea under you explodes).",
+  "date": "2026-12-14T09:02:01Z"
 }
