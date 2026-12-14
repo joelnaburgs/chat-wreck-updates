@@ -1,9 +1,9 @@
 {
-  "version": "0.33.3",
-  "zip": "chat-wreck-0.33.3.zip",
-  "sha256": "96982659b63adf9f07d469bfdd82311c4bade6a0e2b7bbb404efeb1d4e74e9b0",
-  "size": 5637931,
+  "version": "0.33.4",
+  "zip": "chat-wreck-0.33.4.zip",
+  "sha256": "5f14a30a5a0ece05e5530a386e1ddab695e45cb1dba643897aec0baafc5e09de",
+  "size": 5638107,
   "files": 2737,
-  "notes": "Overlay tab: one-click 'Fix network access' so Windows never blocks the streaming PC from the Top likers board again.",
-  "date": "2026-12-14T02:15:19Z"
+  "notes": "Removed the 'Fix network access' button (antivirus flagged it).",
+  "date": "2026-12-14T06:24:08Z"
 }
