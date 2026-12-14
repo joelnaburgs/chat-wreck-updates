@@ -1,9 +1,9 @@
 {
   "version": "0.33.5",
   "zip": "chat-wreck-0.33.5.zip",
-  "sha256": "0acf6391d213abffbf0651b58e9fd057887e5bbaf812262f479e0409687a18df",
-  "size": 5639841,
+  "sha256": "ba0e07efc5514d24f05e707fc17fa9d6b4bcac70560bac2019739fd4b1c7c30f",
+  "size": 5640509,
   "files": 2737,
-  "notes": "Minecraft: Nuke works on boats and in water. You're held still for a 6-second build-up, then the sea under you erupts in a huge blast. New 'Unfreeze me' safety button.",
-  "date": "2026-12-14T09:14:31Z"
+  "notes": "Minecraft: Nuke works on boats and in water (held still for a 6-second build-up, then a huge blast). Leftover TNT from the nuke is now always set off. New 'Unfreeze me' safety button.",
+  "date": "2026-12-14T09:22:53Z"
 }
