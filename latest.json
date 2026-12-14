@@ -1,9 +1,9 @@
 {
-  "version": "0.33.2",
-  "zip": "chat-wreck-0.33.2.zip",
-  "sha256": "95df458e251d0cdf81389686861125fdb5f662de751e65982449d078e96ea2ed",
-  "size": 5636926,
+  "version": "0.33.3",
+  "zip": "chat-wreck-0.33.3.zip",
+  "sha256": "96982659b63adf9f07d469bfdd82311c4bade6a0e2b7bbb404efeb1d4e74e9b0",
+  "size": 5637931,
   "files": 2737,
-  "notes": "Sounds tab now says which game the sounds are for. Each game keeps its own gift sounds.",
-  "date": "2026-12-13T04:22:57Z"
+  "notes": "Overlay tab: one-click 'Fix network access' so Windows never blocks the streaming PC from the Top likers board again.",
+  "date": "2026-12-14T02:15:19Z"
 }
