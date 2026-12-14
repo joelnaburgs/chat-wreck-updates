@@ -1,9 +1,9 @@
 {
   "version": "0.33.5",
   "zip": "chat-wreck-0.33.5.zip",
-  "sha256": "7cc5f7be96f79277826649dce46448325170ff45988334e364e9b42e6e813dd6",
-  "size": 5639043,
+  "sha256": "0acf6391d213abffbf0651b58e9fd057887e5bbaf812262f479e0409687a18df",
+  "size": 5639841,
   "files": 2737,
-  "notes": "Minecraft: Nuke now works on boats and in water. Bubbles build up under you for 3 seconds, then the sea underneath erupts.",
-  "date": "2026-12-14T09:07:45Z"
+  "notes": "Minecraft: Nuke works on boats and in water. You're held still for a 6-second build-up, then the sea under you erupts in a huge blast. New 'Unfreeze me' safety button.",
+  "date": "2026-12-14T09:14:31Z"
 }
