@@ -1,9 +1,9 @@
 {
-  "version": "0.33.4",
-  "zip": "chat-wreck-0.33.4.zip",
-  "sha256": "5f14a30a5a0ece05e5530a386e1ddab695e45cb1dba643897aec0baafc5e09de",
-  "size": 5638107,
+  "version": "0.35.0",
+  "zip": "chat-wreck-0.35.0.zip",
+  "sha256": "36b5dec38702e1c63690d064c9ab13bd2c88cfcab591ec2d2ab44ad6ea9816ff",
+  "size": 5643143,
   "files": 2737,
-  "notes": "Removed the 'Fix network access' button (antivirus flagged it).",
-  "date": "2026-12-14T06:24:08Z"
+  "notes": "Sounds: new Find sounds search. Search or browse trending and popular sounds, preview, and add them to your library in one click. Also includes the orange update (0.34.0).",
+  "date": "2026-12-14T10:49:09Z"
 }
