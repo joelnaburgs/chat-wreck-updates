@@ -1,9 +1,9 @@
 {
   "version": "0.33.5",
   "zip": "chat-wreck-0.33.5.zip",
-  "sha256": "159f032435323fc4866b52b31af060712806f6cff68e95d943c3a59e83b68113",
-  "size": 5638703,
+  "sha256": "7cc5f7be96f79277826649dce46448325170ff45988334e364e9b42e6e813dd6",
+  "size": 5639043,
   "files": 2737,
-  "notes": "Minecraft: Nuke now works on boats and in water (the sea under you explodes).",
-  "date": "2026-12-14T09:02:01Z"
+  "notes": "Minecraft: Nuke now works on boats and in water. Bubbles build up under you for 3 seconds, then the sea underneath erupts.",
+  "date": "2026-12-14T09:07:45Z"
 }
