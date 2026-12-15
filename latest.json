@@ -1,9 +1,9 @@
 {
-  "version": "0.33.6",
-  "zip": "chat-wreck-0.33.6.zip",
-  "sha256": "324325e33568c0953d6b91e303f2925fae2ccc36775ed18907c7a34872bba026",
-  "size": 5638284,
+  "version": "0.36.1",
+  "zip": "chat-wreck-0.36.1.zip",
+  "sha256": "52aaf41205421971b9495818cb7e50dac5370f239345e96a776723f9021162a2",
+  "size": 5643533,
   "files": 2737,
-  "notes": "Top likers shows short counts: 1K, 5.5K, 10.5K, 1.2M.",
-  "date": "2026-12-15T02:15:34Z"
+  "notes": "Getting Over It: Heart Me orange (real hit, knocks you back), Remove one hat, No hats this run (with on-screen notice). Find sounds (search + trending). Minecraft water nuke. Includes the like-count fixes from 0.33.5/0.33.6.",
+  "date": "2026-12-15T02:19:05Z"
 }
