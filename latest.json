@@ -1,9 +1,9 @@
 {
-  "version": "0.33.5",
-  "zip": "chat-wreck-0.33.5.zip",
-  "sha256": "5e808f0d7261b3d123a8df1613287ebf3f44d4cea7776d3f93850c000bb139c6",
-  "size": 5638208,
+  "version": "0.33.6",
+  "zip": "chat-wreck-0.33.6.zip",
+  "sha256": "324325e33568c0953d6b91e303f2925fae2ccc36775ed18907c7a34872bba026",
+  "size": 5638284,
   "files": 2737,
-  "notes": "Fix: Top likers now counts every tap (TikTok sends taps in batches; we were counting each batch as 1).",
-  "date": "2026-12-15T02:12:33Z"
+  "notes": "Top likers shows short counts: 1K, 5.5K, 10.5K, 1.2M.",
+  "date": "2026-12-15T02:15:34Z"
 }
