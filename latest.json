@@ -1,9 +1,9 @@
 {
-  "version": "0.36.1",
-  "zip": "chat-wreck-0.36.1.zip",
-  "sha256": "52aaf41205421971b9495818cb7e50dac5370f239345e96a776723f9021162a2",
-  "size": 5643533,
+  "version": "0.37.0",
+  "zip": "chat-wreck-0.37.0.zip",
+  "sha256": "cdaab7bc4986a71b7e84623a5de41b9bd54ee4147134221d70dd5eede81ac564",
+  "size": 5644096,
   "files": 2737,
-  "notes": "Getting Over It: Heart Me orange (real hit, knocks you back), Remove one hat, No hats this run (with on-screen notice). Find sounds (search + trending). Minecraft water nuke. Includes the like-count fixes from 0.33.5/0.33.6.",
-  "date": "2026-12-15T02:19:05Z"
+  "notes": "Sounds: download any sound to your PC (\u2b07 on each row and on search results). Row dropdown option renamed to Select sound from library.",
+  "date": "2026-12-15T03:33:27Z"
 }
