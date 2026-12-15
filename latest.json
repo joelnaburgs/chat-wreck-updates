@@ -1,9 +1,9 @@
 {
-  "version": "0.36.1",
-  "zip": "chat-wreck-0.36.1.zip",
-  "sha256": "52aaf41205421971b9495818cb7e50dac5370f239345e96a776723f9021162a2",
-  "size": 5643533,
+  "version": "0.37.1",
+  "zip": "chat-wreck-0.37.1.zip",
+  "sha256": "5d07936511c2d69170d812d211ff479861fda13e2fc6dca22491e31b3e6822b8",
+  "size": 5644816,
   "files": 2737,
-  "notes": "Getting Over It: Heart Me orange (real hit, knocks you back), Remove one hat, No hats this run (with on-screen notice). Find sounds (search + trending). Minecraft water nuke. Includes the like-count fixes from 0.33.5/0.33.6.",
-  "date": "2026-12-15T02:19:05Z"
+  "notes": "Minecraft: Heart Me now spawns a pet wolf (tamed to you, gifter's name on top, armour, random coat and collar). Pork Me is still available as an action. Includes 0.37.0 (download sounds).",
+  "date": "2026-12-15T06:10:59Z"
 }
